@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-label="ФОТО 01 · ГЕРОЙ">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#132635"/>
+      <stop offset="1" stop-color="#0B1620"/>
+    </linearGradient>
+    <pattern id="hatch" width="7" height="7" patternTransform="rotate(35)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="7" stroke="#C9A227" stroke-opacity="0.16" stroke-width="1.6"/>
+    </pattern>
+  </defs>
+  <rect width="900" height="1200" fill="url(#g)"/>
+  <rect width="900" height="1200" fill="url(#hatch)"/>
+  <g fill="#C9A227" fill-opacity="0.20"><circle cx="450.0" cy="480.0" r="156.0"/><path d="M174.0 1104.0 c0-240.0 120.0-336.00000000000006 276.0-336.00000000000006 s276.0 96.0 276.0 336.00000000000006z"/></g>
+  <g fill="none" stroke="#C8452D" stroke-opacity="0.5" stroke-width="1.5">
+    <rect x="14" y="14" width="872" height="1172"/>
+  </g>
+  <g font-family="ui-monospace, monospace" fill="#F2EFE9" fill-opacity="0.62">
+    <text x="28" y="42" font-size="33.6" letter-spacing="3">ФОТО 01 · ГЕРОЙ</text>
+    <text x="28" y="1174" font-size="28.8" letter-spacing="2" fill-opacity="0.45">заменить · 900x1200 · jpg</text>
+  </g>
+</svg>
